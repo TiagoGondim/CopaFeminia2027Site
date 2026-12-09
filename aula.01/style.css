@@ -368,5 +368,42 @@ footer a{
     border-color: #2F54D6;
 }
 
+.lista-seleceos{
+    padding: 32px 0 0;
+}
 
+.grupo-selecoes{
+    padding: 32px 0 0;
+}
 
+.grupo-selecoes {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.grupo-confederacao {
+    border: 2px solid #2F54D6;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.grupo-confederacao h3 {
+    font-size: 22px;
+    color: #2F54D6;
+}
+
+.grupo-confederacao ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1 fr));
+    gap: 8px 24px;
+}
+
+.grupo-confederacao li {
+    padding: 6px 0;
+    border-bottom: 1px solid #B7D93A;
+}
