@@ -296,10 +296,77 @@ footer a{
     flex-direction: column;
 }
 
-.placeholder img{
+.placeholder img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     border-radius: 8px;
-
 }
+
+#selecoes-lista {
+    padding: 56px 0 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#selecoes-lista h1 {
+    font-size: 40px;
+    line-height: 1.1;
+    color:#2F54D6;
+}
+
+#selecoes-lista p {
+    font-size: 18px;
+    color: #444444;
+}
+
+.resumo-confederacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 24px 0;
+}
+
+.resumo-confederacoes h2,
+.grupo-selecoes h2,
+.repescagem h2 {
+    font-size: 28px;
+}
+
+.lista-confederacoes {
+   display: grid;
+   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.card-confederacao {
+    border: 1px solid #BDBDBD;
+    background: #F4F3FA;
+    border-radius: 12px;
+}
+
+.card-confederacao a {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 24px;
+    color: #352650;
+    text-decoration: none;
+}
+
+.card-confederacao h3 {
+    font-size: 20px;
+}
+
+.card-confederacao p {
+    font-weight: 600;
+    color: #2F54D6;
+}
+
+.card-confederacao:hover {
+    border-color: #2F54D6;
+}
+
+
+
