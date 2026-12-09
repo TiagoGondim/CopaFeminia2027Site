@@ -459,3 +459,57 @@ footer a{
         grid-template-columns: 1fr;
     }
 }
+
+/* Sedes */
+
+.lista-sedes {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 24px 0;
+}
+
+.lista-sedes h2 {
+    font-size: 28px;
+}
+
+.grade-sedes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+    gap: 24px;
+}
+
+.card-sede {
+    border: 2px solid #2F54D6;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-sede h3 {
+    font-size: 22px;
+}
+
+.card-sede .total-jogos {
+    font-weight: 700;
+    color: #2F54D6;
+}
+
+.card-sede ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: #444444;
+}
+
+.card-sede li {
+    padding-top: 6px;
+    border-top: 1px solid #B7D93A;
+}
+
+.card-sede strong {
+    color: #E0409B
+}
