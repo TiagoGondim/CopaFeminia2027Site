@@ -375,9 +375,9 @@ footer a{
 
 .grupo-selecoes{
     display: grid;
-    grid-template-columns: repeat(auto-fill,minmax(300px, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
-    align-items: start;
+    align-items: stretch;
 }
 
 .grupo-selecoes > h2{
@@ -395,7 +395,8 @@ footer a{
 }
 
 .grupo-confederacao h3 {
-    font-size: 22px;
+    font-size: 20px;
+    min-height: 2.6em;
     color: #2F54D6;
 }
 
@@ -407,13 +408,19 @@ footer a{
 }
 
 .grupo-confederacao li {
-    padding: 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
     border-bottom: 1px solid #B7D93A;
 }
-
-#europa {
-    grid-column: span 2;
+.grupo-confederacao li > img{
+    width: 28px;
+    height: 20px;
+    object-fit: cover;
+    border-radius: 3px;
+    border: 1px solid #E4E2F0;
 }
+
 
 #europa ul {
     grid-template-columns: 1fr 1fr;
