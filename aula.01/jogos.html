@@ -1,21 +1,89 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jogos</title>
+    <title>Jogos - Copa Feminina 2027</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <p>Copa do Mundo Feminina</p>
-        <nav aria-label="Principal"></nav>
-        <ul>
-            <li><a href="Index.html">Início</a></li>
-            <li><a href="selecoes.html">Seleções</a></li>
-            <li><a href="sedes.html">Sedes</a></li>
-            <li><a href="jogos.html">Jogos</a></li>
-        </ul>
+        <div>
+            <a href="Index.html">Copa Feminina 2027</a>
+            <nav aria-label="Principal">
+                <ul>
+                    <li><a href="Index.html">Inicio</a></li>
+                    <li><a href="selecoes.html">Seleções</a></li>
+                    <li><a href="sedes.html">Sedes</a></li>
+                    <li><a href="jogos.html" aria-current="page">Jogos</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-</body>
-<p>Página teste! Retornar para aba <strong>Início</strong></p>
-</html>
+<main>
+    <section id="jogos-lista" aria-labelledby="jogos-titulo">
+        <h1 id="jogos-titulo">Jogos</h1>
+        <p>Acompanhe a fase de grupos do Brasil e deixe o seu palpite.</p>
+    </section>
+
+    <div class="divisao-jogos">
+        <section class="jogos-brasil" aria-labelledby="brasil-titulo">
+            <h2 id="brasil-titulo">Jogos do Brasil na fase de grupos</h2>
+
+            <article class="card-jogo">
+                <p class="rodada">1ª rodada</p>
+                <h3>Brasil x <span>A definir</span></h3>
+                <p>Data: a definir</p>
+                <p>Estádio: a definir</p>
+            </article>
+
+            <article class="card-jogo">
+                <p class="rodada">2ª rodada</p>
+                <h3>Brasil x <span>A definir</span></h3>
+                <p>Data: a definir</p>
+                <p>Estádio: a definir</p>
+            </article>
+
+            <article class="card-jogo">
+                <p class="rodada">3ª rodada</p>
+                <h3>Brasil x <span>A definir</span></h3>
+                <p>Data: a definir</p>
+                <p>Estádio: a definir</p>
+            </article>
+        </section>
+
+        <section class="palpites" aria-labelledby="palpites-titulo">
+            <h2 id="palpites-titulo">Seu palpite</h2>
+
+            <form class="form-palpite">
+                <div class="campo">
+                    <label for="rodada">Qual jogo?</label>
+                    <select id="rodada" name="rodada">
+                        <option>1ª rodada</option>
+                        <option>2ª rodada</option>
+                        <option>3ª rodada</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="adversario">Quem será o adversário?</label>
+                    <input type="text" id="adversario" name="adversario" placeholder="Ex.: Japão">
+                </div>
+
+                <div class="campo placar">
+                    <label for="gols-brasil">Placar</label>
+                    <div>
+                        <input type="number" id="gols-brasil" name="gols-brasil" min="0" value="0" aria-label="Gols do Brasil">
+                        <span aria-hidden="true">x</span>
+                        <input type="number" id="gols-adversario" name="gols-adversario" min="0" value="0" aria-label="Gols do adversário">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-primary">Enviar palpite</button>
+            </form>
+        </section>
+    </div>
+</main>
