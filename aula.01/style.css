@@ -521,6 +521,29 @@ footer a{
     color: #E0409B
 }
 
+.card-sede {
+    overflow: hidden;
+}
+
+.card-sede > img {
+    display: block;
+    width: calc(100% + 48px);
+    max-width: none;
+    height: 180px;
+    object-fit: cover;
+    margin: -24px -24px 6px;
+}
+
+.card-sede .estadio {
+    font-size: 15px;
+    font-weight: 700;
+    color: #352650;
+    background: #B7D93A;
+    align-self: flex-start;
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+
 /*jogos*/
 
 #jogos-lista {
