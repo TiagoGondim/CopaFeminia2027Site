@@ -513,3 +513,115 @@ footer a{
 .card-sede strong {
     color: #E0409B
 }
+
+/*jogos*/
+
+#jogos-lista {
+    padding: 56px 0 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#jogos-lista h1 {
+    font-size: 40px;
+    line-height: 1.1;
+    color: #2F54D6;
+}
+
+#jogos-lista p {
+    font-size: 18px;
+    color: #444444;
+}
+
+.divisao-jogos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
+    gap: 32px;
+    align-items: start;
+    padding: 24px 0;
+}
+
+.jogos-brasil,
+.palpites {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.jogos-brasil h2,
+.palpites h2 {
+    font-size: 28px;
+}
+
+.card-jogo {
+    border: 2px solid #2F54D6;
+    border-radius: 12px;
+    padding: 20px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.card-jogo .rodada {
+    font-weight: 700;
+    color: #E0409B;
+}
+
+.card-jogo h3 {
+    font-size: 22px;
+}
+
+.card-jogo span {
+    color: #555555;
+}
+
+.palpites {
+    background: #B7D93A;
+    border-radius: 12px;
+    padding: 28px 24px;
+}
+
+.form-palpite {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo label {
+    font-weight: 600;
+}
+
+.campo input,
+.campo select {
+    padding: 12px 14px;
+    border: 2px solid #352650;
+    border-radius: 8px;
+    font: inherit;
+    background: #FFFFFF;
+    color: #352650;
+}
+
+.placar > div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.placar input {
+    width: 80px;
+    text-align: center;
+}
+
+.form-palpite button {
+    border: 0;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+}
